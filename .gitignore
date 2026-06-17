@@ -1,0 +1,25 @@
+# Keil MDK-ARM build outputs
+MDK-ARM/Project_Balance/*.o
+MDK-ARM/Project_Balance/*.d
+MDK-ARM/Project_Balance/*.crf
+MDK-ARM/Project_Balance/*.axf
+MDK-ARM/Project_Balance/*.hex
+MDK-ARM/Project_Balance/*.htm
+MDK-ARM/Project_Balance/*.lnp
+MDK-ARM/Project_Balance/*.map
+MDK-ARM/Project_Balance/*.dep
+MDK-ARM/Project_Balance/*.iex
+MDK-ARM/Project_Balance/*.Bak
+MDK-ARM/Project_Balance/*.build_log.htm
+
+# J-Link debug logs
+MDK-ARM/JLinkLog.txt
+MDK-ARM/JLinkSettings.ini
+
+# Keil user-specific UI settings
+MDK-ARM/*.uvguix.*
+
+# General backups and temp files
+*.bak
+*.tmp
+*~
